@@ -59,7 +59,7 @@
     </div>
     <div style="display:flex;gap:6px"><button class="iconbtn" id="infoBtn" aria-label="Info" title="Info"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v6"/><path d="M12 7.5h.01"/></svg></button><button class="iconbtn" id="refreshBtn" aria-label="Wetter aktualisieren" title="Wetter aktualisieren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6v5h-5"/><path d="M19 11a7.5 7.5 0 1 0 .2 4.2"/></svg></button></div>
   </div>
-  <div class="version">Version 6.6 · <button id="updateBtn" class="version-update current" type="button">Prüfe …</button></div>
+  <div class="version">Version 6.7 · <button id="updateBtn" class="version-update current" type="button">Prüfe …</button></div>
 
   <section class="hero">
     <div class="hero-top"><div><div class="hero-temp" id="temp">--°</div><div class="condition" id="condition">Lädt …</div></div><div class="hero-icon" id="heroIcon">◌</div></div>
@@ -93,12 +93,12 @@
 <div class="info-block"><h3>Als App installieren</h3><p><strong>iPhone / iPad</strong></p><ol><li>Diese Seite in Safari öffnen.</li><li>Auf <strong>Teilen</strong> tippen.</li><li><strong>Zum Home-Bildschirm</strong> wählen.</li><li><strong>Hinzufügen</strong> bestätigen.</li></ol><p style="margin-top:9px"><strong>Android</strong></p><ol><li>Diese Seite in Chrome öffnen.</li><li>Das Menü <strong>⋮</strong> öffnen.</li><li><strong>App installieren</strong> oder <strong>Zum Startbildschirm</strong> wählen.</li></ol></div>
 <div class="settings-row"><div><b>Expertenmodus</b><small>Blendet Modell-Rohdaten, automatische Modellprüfung und technische Vergleichsdetails ein. Die Auswertung läuft im Hintergrund immer weiter.</small></div><label class="switch"><input id="expertToggle" type="checkbox"><span class="slider"></span></label></div>
 <div class="info-block"><h3>Daten &amp; Quellen</h3><p>Vorhersagen und Beobachtungen werden aus mehreren Quellen verständlich zusammengeführt. Amtliche Messungen und Warnungen stammen vom DWD; Bright Sky dient als technischer Zugriff auf DWD-Daten.</p><div class="info-source"><span class="info-chip">DWD</span><span class="info-chip">Bright Sky</span><span class="info-chip">Open-Meteo</span><span class="info-chip">RainViewer</span><span class="info-chip">ECMWF</span><span class="info-chip">ICON</span><span class="info-chip">GFS</span></div></div>
-<div class="info-block"><h3>Über die App</h3><p>Eine werbefreie Wetter-PWA mit verständlicher Normalansicht und optionalem Expertenmodus. <strong>Version 6.6</strong></p></div>
+<div class="info-block"><h3>Über die App</h3><p>Eine werbefreie Wetter-PWA mit verständlicher Normalansicht und optionalem Expertenmodus. <strong>Version 6.7</strong></p></div>
 </div></div>
 <div class="overlay" id="favOverlay"><div class="sheet"><div class="sheet-head"><h2>Favoriten verwalten</h2><button class="closebtn" data-close="favOverlay">×</button></div><p class="sheet-note">Mit ↑ und ↓ legst du deine eigene Reihenfolge fest. Die Liste wird nur auf diesem Gerät gespeichert.</p><div class="fav-list" id="favList"></div></div></div>
 
 <script>
-const VERSION='6.6';
+const VERSION='6.7';
 const $=s=>document.querySelector(s);
 const EXPERT_KEY='wetter_expert_mode';
 function expertEnabled(){return localStorage.getItem(EXPERT_KEY)==='1'}
